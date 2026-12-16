@@ -1,11 +1,23 @@
-# Workflows
-# should have name
 
-# Jobs
-# should be inside the workflow
+# Workflow name
+name: Hello
 
-# Steps
-# should be inside the job
+# Defines when the workflow should run
+on:
+  workflow_dispatch:
 
-# Actions
-# should be inside the steps
+# Jobs define what the workflow should do.
+# A workflow can contain one or more jobs.
+jobs:
+  # First job
+  say-hello:
+    # Specifies the runner (GitHub-hosted Ubuntu virtual machine).
+    runs-on: ubuntu-latest
+    # that ephermal container will have steps to execute, hence name those steps and use run:
+    # run has the command
+
+    # Steps define the individual tasks inside a job.
+    steps:
+      - name: Say hello to everyone
+        # Runs a shell command on the runner.
+        run: echo "Hello Dosto"
