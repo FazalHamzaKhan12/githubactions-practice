@@ -1,0 +1,15 @@
+# What is goal of your workflow 
+# Goal: Whenever someone changes the python code, the liner will check if the sytax, format or indentation is correct or not
+
+name: Python Linter
+
+on:
+  push: 
+    paths: "*.py"
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout/clone the code
+        uses: actions/checkout@v7
