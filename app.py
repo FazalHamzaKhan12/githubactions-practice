@@ -1,12 +1,17 @@
-from flask import Flask, render_template
-app = Flask(__name__)
 
+marks = 75
 
-@app.route('/')
-def hello_world():
-    return render_template('index.html')
+if marks >= 90:
+    print("Grade: A")
 
+elif marks >= 80:
+    print("Grade: B")
 
-@app.route('/health')
-def health():
-    return 'Server is up and running'
+elif marks >= 70:
+    print("Grade: C")
+
+elif marks >= 60:
+    print("Grade: D")
+
+else:
+    print("Grade: Fail")
