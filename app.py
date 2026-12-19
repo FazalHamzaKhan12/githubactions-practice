@@ -15,3 +15,5 @@ elif marks >= 60:
 
 else:
     print("Grade: Fail")
+
+hd opythdc
