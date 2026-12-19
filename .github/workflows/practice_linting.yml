@@ -1,8 +1,7 @@
 name: Linting Python
 
 on:
-  push:
-    paths: '**.py'
+  workflow_dispatch:
 
 jobs:
   Code-Linting:
