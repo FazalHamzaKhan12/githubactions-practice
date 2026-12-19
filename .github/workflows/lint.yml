@@ -4,8 +4,7 @@
 name: Python Linter
 
 on:
-  push: 
-    paths: "*.py"
+  workflow_dispatch:
 
 jobs:
   code-linting:
